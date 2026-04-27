@@ -1,0 +1,244 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.exploreeasy:exploreeasy-backend >-----------------
+[INFO] Building ExploreEasy Backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.4:run (default-cli) > test-compile @ exploreeasy-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ exploreeasy-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ exploreeasy-backend ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ exploreeasy-backend ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\OneDrive\Desktop\Spring\exploreeasy\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ exploreeasy-backend ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.4:run (default-cli) < test-compile @ exploreeasy-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.4:run (default-cli) @ exploreeasy-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-04-03T16:35:47.834+05:30  INFO 19924 --- [exploreeasy] [           main] com.exploreeasy.ExploreeasyApplication   : Starting ExploreeasyApplication using Java 17.0.12 with PID 19924 (C:\Users\HP\OneDrive\Desktop\Spring\exploreeasy\backend\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\Spring\exploreeasy\backend)
+2026-04-03T16:35:47.836+05:30 DEBUG 19924 --- [exploreeasy] [           main] com.exploreeasy.ExploreeasyApplication   : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-03T16:35:47.837+05:30  INFO 19924 --- [exploreeasy] [           main] com.exploreeasy.ExploreeasyApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-04-03T16:35:49.638+05:30  INFO 19924 --- [exploreeasy] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-03T16:35:49.885+05:30  INFO 19924 --- [exploreeasy] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 235 ms. Found 7 JPA repository interfaces.
+2026-04-03T16:35:50.926+05:30  INFO 19924 --- [exploreeasy] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-03T16:35:50.942+05:30  INFO 19924 --- [exploreeasy] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-03T16:35:50.942+05:30  INFO 19924 --- [exploreeasy] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-03T16:35:51.044+05:30  INFO 19924 --- [exploreeasy] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-03T16:35:51.045+05:30  INFO 19924 --- [exploreeasy] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3123 ms
+2026-04-03T16:35:51.446+05:30  INFO 19924 --- [exploreeasy] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-03T16:35:51.566+05:30  INFO 19924 --- [exploreeasy] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-03T16:35:51.621+05:30  INFO 19924 --- [exploreeasy] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-03T16:35:52.032+05:30  INFO 19924 --- [exploreeasy] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-03T16:35:52.108+05:30  INFO 19924 --- [exploreeasy] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-03T16:35:52.411+05:30  INFO 19924 --- [exploreeasy] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-04-03T16:35:52.413+05:30  INFO 19924 --- [exploreeasy] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-03T16:35:52.449+05:30  WARN 19924 --- [exploreeasy] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-03T16:35:53.812+05:30  INFO 19924 --- [exploreeasy] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table bookings (
+        id bigint generated by default as identity,
+        booked_at timestamp(6),
+        end_date date not null,
+        num_travelers integer,
+        special_notes TEXT,
+        start_date date not null,
+        status varchar(255) check (status in ('PENDING','CONFIRMED','CANCELLED','COMPLETED')),
+        total_cost numeric(12,2),
+        updated_at timestamp(6),
+        destination_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table chat_messages (
+        id bigint generated by default as identity,
+        created_at timestamp(6),
+        message TEXT not null,
+        sender varchar(255) not null check (sender in ('USER','BOT')),
+        session_id varchar(100),
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table destinations (
+        id bigint generated by default as identity,
+        avg_cost_per_day numeric(10,2),
+        best_season varchar(100),
+        city varchar(100),
+        climate varchar(50),
+        country varchar(100) not null,
+        created_at timestamp(6),
+        currency varchar(10),
+        description TEXT,
+        image_url varchar(500),
+        is_trending boolean,
+        latitude numeric(10,6),
+        longitude numeric(10,6),
+        name varchar(150) not null,
+        rating float(24),
+        review_count integer,
+        tags varchar(300),
+        primary key (id)
+    )
+Hibernate: 
+    create table itineraries (
+        id bigint generated by default as identity,
+        activities TEXT,
+        created_at timestamp(6),
+        day_number integer not null,
+        description TEXT,
+        title varchar(200),
+        booking_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table reviews (
+        id bigint generated by default as identity,
+        comment TEXT,
+        created_at timestamp(6),
+        rating integer not null,
+        title varchar(200),
+        booking_id bigint,
+        destination_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        id bigint generated by default as identity,
+        budget_range varchar(50),
+        created_at timestamp(6),
+        email varchar(150) not null,
+        interests TEXT,
+        is_active boolean,
+        name varchar(100) not null,
+        password varchar(255) not null,
+        profile_pic varchar(500),
+        role varchar(255) not null check (role in ('USER','ADMIN')),
+        updated_at timestamp(6),
+        primary key (id)
+    )
+Hibernate: 
+    create table wishlist (
+        id bigint generated by default as identity,
+        added_at timestamp(6),
+        destination_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists users 
+       drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+Hibernate: 
+    alter table if exists users 
+       add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: 
+    alter table if exists wishlist 
+       drop constraint if exists UK56t2skmcu81d6ndpof8gnf02y
+Hibernate: 
+    alter table if exists wishlist 
+       add constraint UK56t2skmcu81d6ndpof8gnf02y unique (user_id, destination_id)
+Hibernate: 
+    alter table if exists bookings 
+       add constraint FKrpjxux9pr4ygag92cgwetqc1i 
+       foreign key (destination_id) 
+       references destinations
+Hibernate: 
+    alter table if exists bookings 
+       add constraint FKeyog2oic85xg7hsu2je2lx3s6 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists chat_messages 
+       add constraint FK6f0y4l43ihmgfswkgy9yrtjkh 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists itineraries 
+       add constraint FKr3iltc7dji2o2e0y2k55cfph8 
+       foreign key (booking_id) 
+       references bookings
+Hibernate: 
+    alter table if exists reviews 
+       add constraint FK28an517hrxtt2bsg93uefugrm 
+       foreign key (booking_id) 
+       references bookings
+Hibernate: 
+    alter table if exists reviews 
+       add constraint FKo07xgps8spbcjhqpj559t835x 
+       foreign key (destination_id) 
+       references destinations
+Hibernate: 
+    alter table if exists reviews 
+       add constraint FKcgy7qjc1r99dp117y9en6lxye 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists wishlist 
+       add constraint FKkbq0h2btbxtcfe5dgng2iofyr 
+       foreign key (destination_id) 
+       references destinations
+Hibernate: 
+    alter table if exists wishlist 
+       add constraint FKtrd6335blsefl2gxpb8lr0gr7 
+       foreign key (user_id) 
+       references users
+2026-04-03T16:35:54.043+05:30  INFO 19924 --- [exploreeasy] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-03T16:35:54.514+05:30 DEBUG 19924 --- [exploreeasy] [           main] com.exploreeasy.security.JwtAuthFilter   : Filter 'jwtAuthFilter' configured for use
+2026-04-03T16:35:54.763+05:30  INFO 19924 --- [exploreeasy] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-03T16:35:56.094+05:30  WARN 19924 --- [exploreeasy] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-03T16:35:57.004+05:30  INFO 19924 --- [exploreeasy] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-04-03T16:35:57.264+05:30  INFO 19924 --- [exploreeasy] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5fa842b5, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@184cd907, org.springframework.security.web.context.SecurityContextHolderFilter@7f277cf6, org.springframework.security.web.header.HeaderWriterFilter@7568f5bc, org.springframework.web.filter.CorsFilter@25a0c208, org.springframework.security.web.authentication.logout.LogoutFilter@90d4173, com.exploreeasy.security.JwtAuthFilter@6812708d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2d8ef86b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@49f4792a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3f993305, org.springframework.security.web.session.SessionManagementFilter@12b6713c, org.springframework.security.web.access.ExceptionTranslationFilter@21e67d8d, org.springframework.security.web.access.intercept.AuthorizationFilter@7342eb53]
+2026-04-03T16:35:58.235+05:30  WARN 19924 --- [exploreeasy] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-03T16:35:58.242+05:30  INFO 19924 --- [exploreeasy] [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-03T16:35:58.247+05:30  INFO 19924 --- [exploreeasy] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-03T16:35:58.250+05:30  INFO 19924 --- [exploreeasy] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-03T16:35:58.291+05:30  INFO 19924 --- [exploreeasy] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-03T16:35:58.348+05:30 ERROR 19924 --- [exploreeasy] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  16.948 s
+[INFO] Finished at: 2026-04-03T16:35:58+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.4:run (default-cli) on project exploreeasy-backend: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

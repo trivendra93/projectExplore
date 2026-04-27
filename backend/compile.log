@@ -1,0 +1,67 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.exploreeasy:exploreeasy-backend >-----------------
+[INFO] Building ExploreEasy Backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ exploreeasy-backend ---
+[INFO] Deleting C:\Users\HP\OneDrive\Desktop\Spring\exploreeasy\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ exploreeasy-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ exploreeasy-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 39 source files with javac [debug release 17] to target\classes
+[WARNING] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/main/java/com/exploreeasy/dto/UserDTO.java:[27,20] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ exploreeasy-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ exploreeasy-backend ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ exploreeasy-backend ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\OneDrive\Desktop\Spring\exploreeasy\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ exploreeasy-backend ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 3 source files with javac [debug release 17] to target\test-classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[4,66] package org.springframework.boot.testcontainers.service.connection does not exist
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[6,33] package org.testcontainers.oracle does not exist
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[14,5] cannot find symbol
+  symbol:   class OracleContainer
+  location: class org.example.exploreeasy.TestcontainersConfiguration
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[13,6] cannot find symbol
+  symbol:   class ServiceConnection
+  location: class org.example.exploreeasy.TestcontainersConfiguration
+[INFO] 4 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  18.460 s
+[INFO] Finished at: 2026-04-03T16:16:11+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:testCompile (default-testCompile) on project exploreeasy-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[4,66] package org.springframework.boot.testcontainers.service.connection does not exist
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[6,33] package org.testcontainers.oracle does not exist
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[14,5] cannot find symbol
+[ERROR]   symbol:   class OracleContainer
+[ERROR]   location: class org.example.exploreeasy.TestcontainersConfiguration
+[ERROR] /C:/Users/HP/OneDrive/Desktop/Spring/exploreeasy/backend/src/test/java/org/example/exploreeasy/TestcontainersConfiguration.java:[13,6] cannot find symbol
+[ERROR]   symbol:   class ServiceConnection
+[ERROR]   location: class org.example.exploreeasy.TestcontainersConfiguration
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
